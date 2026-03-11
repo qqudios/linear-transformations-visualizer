@@ -1,0 +1,10 @@
+FIGSIZE = (14, 6)
+
+POINT_SIZE = 30
+
+GRID_ALPHA = 0.3
+
+AXIS_PADDING_RATIO = 0.25
+
+ORIGINAL_TITLE = "Original points"
+TRANSFORMED_TITLE = "Transformed points"
